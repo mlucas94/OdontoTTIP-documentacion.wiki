@@ -1,6 +1,6 @@
 # Arquitectura
 
-##Caso de prueba de ejemplo: Agendar un turno
+## Caso de prueba de ejemplo: Agendar un turno
 
 ### Calendario (front)
 ### Api
