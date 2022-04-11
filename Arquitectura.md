@@ -1,8 +1,7 @@
-#Arquitectura
+# Arquitectura
 
-TODO
-#Calendario (front)
-#Api
-#WebService/Controller
-#Service
-#Persistence
+# Calendario (front)
+# Api
+# WebService/Controller
+# Service
+# Persistence
